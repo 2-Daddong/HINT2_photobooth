@@ -80,8 +80,8 @@ export function createAR(){let last=-Infinity,modeLast='',faces=[],hands=[],acti
  const people=faces.map(p=>{const a=px(p[33]),b=px(p[263]),top=px(p[10]),chin=px(p[152]);const [l,r]=a.x<b.x?[a,b]:[b,a];return {x:(l.x+r.x)/2,y:(l.y+r.y)/2,w:dist(l,r),top,chin,rot:angle(l,r)}});
  for(const p of people)
   {if(mode==='helmet')
-   paint(g,'helmet',p.x,p.y,p.w*2.25,p.rot,.65);
-   if(mode==='birthday')paint(g,'headcon',p.top.x,p.top.y-p.w*.12,p.w*1.45,p.rot,.9)}
+   paint(g,'helmet',p.x,p.y,p.w*2.35,p.rot,.65);
+   if(mode==='birthday')paint(g,'headcon',p.top.x,p.top.y-p.w*.25,p.w*1.45,p.rot,.9)}
  if(mode==='helmet')return;
  // Assign each hand to the nearest face, using face size to normalize cost.
  const groups=people.map(()=>[]);for(const h of hands){h.c=avg(h.p,[0,5,9,13,17]);let best=-1,cost=Infinity;people.forEach((p,i)=>{const d=Math.hypot(h.c.x-p.x,(h.c.y-p.y-p.w*1.5)*.65)/Math.max(p.w,1);if(d<cost){best=i;cost=d}});if(best>=0)groups[best].push(h)}
@@ -101,6 +101,6 @@ export function createAR(){let last=-Infinity,modeLast='',faces=[],hands=[],acti
  }}
  const target=candidates.sort((a,b)=>active?Math.abs(a.owner-active.owner)-Math.abs(b.owner-active.owner):b.score-a.score)[0];
  if(target){if(!pending||Math.abs(target.owner-pending.owner)>W*.15){pending=target;since=t}else pending=target;if(active||t-since>=300){active=active?Object.fromEntries(Object.keys(target).map(k=>[k,active[k]*.65+target[k]*.35])):target;seen=t}}else{pending=null;if(t-seen>500)active=null}
- if(active){if(mode==='handle')paint(g,'handle',active.x,active.y,active.w,active.rot,.92);else paint(g,'cake',active.x,active.y,active.w,0,.95)}
+ if(active){if(mode==='handle')paint(g,'handle',active.x,active.y,active.w,active.rot,.92);else paint(g,'cake',active.x,active.y,active.w*1.2,0,.95)}
  }
 }

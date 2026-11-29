@@ -103,7 +103,7 @@ export function createAR(){let last=-Infinity,modeLast='',faces=[],hands=[],acti
  if(target){if(!pending||Math.abs(target.owner-pending.owner)>W*.15){pending=target;since=t}else pending=target;if(active||t-since>=300){active=active?Object.fromEntries(Object.keys(target).map(k=>[k,active[k]*.65+target[k]*.35])):target;seen=t}}else{pending=null;if(t-seen>500)active=null}
  if(active){
   if(mode==='handle')
-   paint(g,'handle',active.x,active.y+active.w*0.3,active.w,active.rot,.92);
+   paint(g,'handle',active.x,active.y+active.w*0.2,active.w,active.rot,.92);
   else 
    paint(g,'cake',active.x,active.y,active.w*1.2,0,.95)}
  }

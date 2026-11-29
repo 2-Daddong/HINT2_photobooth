@@ -78,7 +78,10 @@ export function createAR(){let last=-Infinity,modeLast='',faces=[],hands=[],acti
  }
  if(t-last>=75&&v.currentTime!==lastVideo){last=t;lastVideo=v.currentTime;try{faces=face?.detectForVideo(v,t).faceLandmarks||[];if(mode!=='helmet'){const r=hand?.recognizeForVideo(v,t);hands=(r?.landmarks||[]).map((p,i)=>({p:p.map(px),world:r.worldLandmarks?.[i],side:(r.handedness??r.handednesses)?.[i]?.[0]?.categoryName,label:r.gestures?.[i]?.[0]?.categoryName,score:r.gestures?.[i]?.[0]?.score||0}))}}catch(e){faces=[];hands=[];console.warn('AR inference',e)}}
  const people=faces.map(p=>{const a=px(p[33]),b=px(p[263]),top=px(p[10]),chin=px(p[152]);const [l,r]=a.x<b.x?[a,b]:[b,a];return {x:(l.x+r.x)/2,y:(l.y+r.y)/2,w:dist(l,r),top,chin,rot:angle(l,r)}});
- for(const p of people){if(mode==='helmet')paint(g,'helmet',p.x,p.y,p.w*2.05,p.rot,.65);if(mode==='birthday')paint(g,'headcon',p.top.x,p.top.y+p.w*.12,p.w*1.35,p.rot,.9)}
+ for(const p of people)
+  {if(mode==='helmet')
+   paint(g,'helmet',p.x,p.y,p.w*2.25,p.rot,.65);
+   if(mode==='birthday')paint(g,'headcon',p.top.x,p.top.y-p.w*.12,p.w*1.45,p.rot,.9)}
  if(mode==='helmet')return;
  // Assign each hand to the nearest face, using face size to normalize cost.
  const groups=people.map(()=>[]);for(const h of hands){h.c=avg(h.p,[0,5,9,13,17]);let best=-1,cost=Infinity;people.forEach((p,i)=>{const d=Math.hypot(h.c.x-p.x,(h.c.y-p.y-p.w*1.5)*.65)/Math.max(p.w,1);if(d<cost){best=i;cost=d}});if(best>=0)groups[best].push(h)}

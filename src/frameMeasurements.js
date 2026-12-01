@@ -2101,6 +2101,6 @@ export const measurements = {
       0.3,
       0.07232245681381957
     ],
-    "path": "/frames/2x1/white_mobility.png"
+    "path": "/frames/2x1/white_mobility_2x1.png"
   }
 };

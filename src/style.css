@@ -29,5 +29,5 @@
 
 .selection-slot:not(:disabled){background:transparent}.selection-slot:not(:disabled):hover{background:#ffffff20}
 
-@media(max-width:600px),(hover:none) and (pointer:coarse){.page-0 .landing>.car{margin-top:70px}}
+@media(max-width:600px),(hover:none) and (pointer:coarse){.page-0 .landing>.car{margin-top:130px}}
 .mobile-save-help{display:block;margin:8px auto;max-width:32em}

@@ -19,7 +19,7 @@ export const measurements = {
         0.03000447828034035
       ]
     ],
-    "background": "#042433",
+    "background": "#062C4D",
     "dateColor": "#ffffff",
     "qr": [
       0.075,
@@ -63,7 +63,7 @@ export const measurements = {
         0.03000447828034035
       ]
     ],
-    "background": "#042433",
+    "background": "#062C4D",
     "dateColor": "#ffffff",
     "qr": [
       0.25,
@@ -120,7 +120,7 @@ export const measurements = {
         0.03000447828034035
       ]
     ],
-    "background": "#042433",
+    "background": "#062C4D",
     "dateColor": "#ffffff",
     "qr": [
       0.25,
@@ -439,7 +439,7 @@ export const measurements = {
         0.02817711328349626
       ]
     ],
-    "background": "#042433",
+    "background": "#062C4D",
     "dateColor": "#ffffff",
     "qr": [
       0.075,
@@ -483,7 +483,7 @@ export const measurements = {
         0.028768699654775604
       ]
     ],
-    "background": "#042433",
+    "background": "#062C4D",
     "dateColor": "#ffffff",
     "qr": [
       0.25,
@@ -540,7 +540,7 @@ export const measurements = {
         0.02875215641173088
       ]
     ],
-    "background": "#042433",
+    "background": "#062C4D",
     "dateColor": "#ffffff",
     "qr": [
       0.25,
@@ -895,7 +895,7 @@ export const measurements = {
         0.02677746999076639
       ]
     ],
-    "background": "#042433",
+    "background": "#062C4D",
     "dateColor": "#ffffff",
     "qr": [
       0.125,
@@ -975,7 +975,7 @@ export const measurements = {
         0.026802218114602587
       ]
     ],
-    "background": "#042433",
+    "background": "#062C4D",
     "dateColor": "#ffffff",
     "qr": [
       0.75,
@@ -1074,7 +1074,7 @@ export const measurements = {
         0.026802218114602587
       ]
     ],
-    "background": "#042433",
+    "background": "#062C4D",
     "dateColor": "#ffffff",
     "qr": [
       0.75,
@@ -1640,7 +1640,7 @@ export const measurements = {
         0.01594301221166893
       ]
     ],
-    "background": "#042433",
+    "background": "#062C4D",
     "dateColor": "#ffffff",
     "qr": [
       0.035,
@@ -1691,7 +1691,7 @@ export const measurements = {
         0.01594301221166893
       ]
     ],
-    "background": "#042433",
+    "background": "#062C4D",
     "dateColor": "#ffffff",
     "qr": [
       0.165,
@@ -1755,7 +1755,7 @@ export const measurements = {
         0.01594301221166893
       ]
     ],
-    "background": "#042433",
+    "background": "#062C4D",
     "dateColor": "#ffffff",
     "qr": [
       0.165,

@@ -1,0 +1,6 @@
+.memory-wall.zigzag-memory{display:block;overflow:hidden;position:absolute;inset:0;pointer-events:none}
+.zigzag-rope{position:absolute;inset:0;overflow:visible}
+.zigzag-photo{position:absolute;top:0;left:0;margin:0;padding:0;background:transparent;visibility:hidden;transform-origin:50% 0;will-change:transform;height:clamp(65px,16vh,155px);width:max-content}
+.zigzag-photo img{display:block;width:auto;height:100%;max-width:clamp(120px,25vw,280px);object-fit:contain;box-shadow:0 4px 12px #0005}
+.zigzag-photo::before{content:'';position:absolute;top:-7px;left:calc(50% - 4px);width:8px;height:19px;z-index:1;background:#d6b27e;border-radius:2px;box-shadow:1px 1px 3px #0005}
+@media(max-width:600px){.zigzag-photo{height:clamp(65px,13vh,115px)}}
